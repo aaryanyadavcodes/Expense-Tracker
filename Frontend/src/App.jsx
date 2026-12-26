@@ -1,10 +1,26 @@
 import React from 'react'
+import Register_page from '../Pages/Register_page'
+import Login_page from '../Pages/Login_page'
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import toast, { Toaster } from 'react-hot-toast';
+
+// react-router vs react-router-dom
+// react-hot-toast vs react-toastify
 
 const App = () => {
   return (
-    <div>
-      <h1 className='text-2xl bg-red-500 text-amber-300' >Welcome to the expense tracker project.</h1>
-    </div>
+    
+    <BrowserRouter>
+    <Toaster  position = 'top-center' />
+    <Routes>
+
+      <Route path = '/register' element = {<Register_page />} />
+      <Route path='/login' element = {<Login_page />} />
+
+    </Routes>
+    </BrowserRouter>
+    
+
   )
 }
 
