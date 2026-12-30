@@ -10,6 +10,7 @@ const verify = async (req, res, next) => {
 
         // Step 1: Extract access token from cookies
         // console.log(req.cookies)
+        // console.log("Inside middleware")
         const access_token = req.cookies?.AccessToken;
         // console.log(access_token)
 

@@ -18,6 +18,8 @@ const Register_page = () => {
             name:inputvalue,
             email:inputemail,
             password:inputpassword
+           },{
+              withCredentials: true
            })
 
            if(response){

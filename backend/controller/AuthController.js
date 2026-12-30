@@ -135,8 +135,9 @@ try {
 
         // ab response ke sath cookies me access and refresh token bhej do;
         const options = {
-            httpOnly:true,
-            secure:false
+            httpOnly: true,
+            secure: false,
+            sameSite: "lax"
         }
     
         return res.
@@ -148,7 +149,7 @@ try {
             success:true
         })
 } catch (error) {
-    throw error
+    throw error 
     }
 }
 

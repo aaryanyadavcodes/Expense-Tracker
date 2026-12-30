@@ -16,6 +16,8 @@ const Login_page = () => {
            const response = await axios.post('http://localhost:4000/api/expense/login',{
             email:inputemail,
             password:inputpassword
+           },{
+              withCredentials: true
            })
 
            if(response){
